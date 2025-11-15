@@ -1,0 +1,107 @@
+[
+  {
+    "id": 1,
+    "name": "Mercurial blancos",
+    "image": "mercurial_blancos.jpg",
+    "description": "Guayos profesionales ligeros, ideales para velocidad y control.",
+    "price_cop": 120000
+  },
+  {
+    "id": 2,
+    "name": "Mercurial rosados",
+    "image": "mercurial_rosados.jpg",
+    "description": "Guayos de alta velocidad con ajuste anatómico y diseño moderno.",
+    "price_cop": 130000
+  },
+  {
+    "id": 3,
+    "name": "Mercurial Phantom",
+    "image": "mercurial_phantom.webp",
+    "description": "Guayos de gama élite con tracción y diseño multicolor.",
+    "price_cop": 150000
+  },
+  {
+    "id": 4,
+    "name": "Mercurial TN",
+    "image": "mercurial_tn.webp",
+    "description": "Guayos edición especial con diseño agresivo y máximo agarre.",
+    "price_cop": 140000
+  },
+  {
+    "id": 5,
+    "name": "Venda cohesiva",
+    "image": "venda_cohesiva.jpg",
+    "description": "Venda elástica autoadhesiva ideal para entrenamientos y recuperación.",
+    "price_cop": 25000
+  },
+  {
+    "id": 6,
+    "name": "Mini espinilleras",
+    "image": "mini_espinilleras.webp",
+    "description": "Espinilleras compactas y ligeras, perfectas para entrenamientos rápidos.",
+    "price_cop": 35000
+  },
+  {
+    "id": 7,
+    "name": "Medias precortadas",
+    "image": "medias_precortadas.jpg",
+    "description": "Medias deportivas de compresión, cómodas y listas para entrenar.",
+    "price_cop": 45000
+  },
+  {
+    "id": 8,
+    "name": "Electroestimulador muscular",
+    "image": "electroestimulador.jpg",
+    "description": "Dispositivo portátil para liberar cargas musculares y relajar después del entrenamiento.",
+    "price_cop": 95000
+  },
+  {
+    "id": 9,
+    "name": "Entrenador de respiración",
+    "image": "entrenador_respiracion.avif",
+    "description": "Herramienta para mejorar la capacidad pulmonar y la resistencia en el deporte.",
+    "price_cop": 60000
+  },
+  {
+    "id": 10,
+    "name": "Medias antideslizantes",
+    "image": "medias_antideslizantes.webp",
+    "description": "Medias con agarre para máxima estabilidad y confort durante el juego.",
+    "price_cop": 55000
+  },
+  {
+    "id": 11,
+    "name": "Bandas elásticas",
+    "image": "bandas_elasticas.webp",
+    "description": "Set de 5 bandas de resistencia con diferentes niveles de tensión. Ideales para fuerza y rehabilitación.",
+    "price_cop": 50000
+  },
+  {
+    "id": 12,
+    "name": "Pesas para tobillos (6 kg)",
+    "image": "pesas_tobillos.webp",
+    "description": "Par de pesas ajustables para tobillos con correas de velcro. Ideal para entrenamientos de resistencia.",
+    "price_cop": 80000
+  },
+  {
+    "id": 13,
+    "name": "Bolso futbolero",
+    "image": "bolso_futbolero.jpg",
+    "description": "Bolso deportivo amplio, resistente al agua, con compartimiento para guayos.",
+    "price_cop": 120000
+  },
+  {
+    "id": 14,
+    "name": "Manga deportiva",
+    "image": "manga_deportiva.avif",
+    "description": "Manga de compresión ligera y transpirable para proteger y mejorar la circulación.",
+    "price_cop": 45000
+  },
+  {
+    "id": 15,
+    "name": "Balón Golty Profesional",
+    "image": "balon_golty.webp",
+    "description": "Balón profesional Golty Origen con tecnología Thermo Tech para máxima durabilidad.",
+    "price_cop": 230000
+  }
+]
